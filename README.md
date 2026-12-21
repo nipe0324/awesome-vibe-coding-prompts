@@ -38,6 +38,7 @@ A list of vibe coding prompt references, AI drive development.
 
 - [humanstack/vibe-coding-template](https://github.com/humanstack/vibe-coding-template) - A modern, modular full-stack application starter template with NextJS frontend and Python FastAPI backend, supabase backend for Vibe coding.
 - [Crazytieguy/fullstack-vibe-coding-template](https://github.com/Crazytieguy/fullstack-vibe-coding-template) - A modern full-stack web application template optimized for developer experience and AI-assisted coding. Built with React, Convex, TanStack Router, Clerk, Vite, and Tailwind CSS.
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## 🛡️ Security
 
